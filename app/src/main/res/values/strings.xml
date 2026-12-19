@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fidan Odak</string>
+    <string name="service_desc">Odak seansı sırasında TikTok ve Instagram\'ın açılmasını engeller. Başka hiçbir veri okunmaz veya kaydedilmez.</string>
+</resources>
