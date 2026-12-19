@@ -109,7 +109,7 @@ class MainActivity : Activity() {
         val startLp = LinearLayout.LayoutParams(MATCH, dp(60))
         startLp.topMargin = dp(12)
         startBtn.layoutParams = startLp
-        startBtn.setOnClickListener { onStart() }
+        startBtn.setOnClickListener { startSession() }
         homeBox.addView(startBtn)
         root.addView(homeBox, LinearLayout.LayoutParams(MATCH, WRAP))
 
@@ -154,7 +154,7 @@ class MainActivity : Activity() {
         }
     }
 
-    private fun onStart() {
+    private fun startSession() {
         if (!BlockerService.isEnabled(this)) {
             AlertDialog.Builder(this)
                 .setTitle("Kilitleme izni gerekli")
